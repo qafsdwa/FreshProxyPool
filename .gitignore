@@ -1,0 +1,14 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+logs/
+run/
+mongo-data/
+mongodb/
+mongodb7/
+*.pid
+*.log
+*.patch
+.env
+.pytest_cache/

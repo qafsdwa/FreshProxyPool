@@ -1,0 +1,21 @@
+FreshProxyPool
+Copyright contributors to FreshProxyPool
+
+This project is derived from xiaosimao/IP_POOL
+(https://github.com/xiaosimao/IP_POOL), which is licensed under the
+Apache License, Version 2.0. The original LICENSE file is retained.
+
+Major changes in this distribution:
+- Ported the project from Python 2.7 to Python 3.
+- Replaced the external crawler framework with an original engine in engine/:
+  a concurrent worker pool, a requests-based downloader with retries,
+  standard-library logging, and set-based URL deduplication.
+- Added nine maintained public HTTP proxy list sources and disabled the
+  original sources that no longer provide usable proxies.
+- Fixed validation and expired-proxy cleanup bugs, and made validation
+  ignore environment proxy settings so the candidate proxy is tested directly.
+- Added service.py and scheduler.py for local process management.
+- Removed machine-specific paths and made MongoDB and API addresses configurable
+  through environment variables.
+
+The crawler engine in this distribution was written for this project and does not include the original project's external crawler framework.
